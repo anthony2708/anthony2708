@@ -21,15 +21,15 @@
       <td>Long Hoa Ward, Tay Ninh Province, Vietnam</td>
     </tr>
     <tr>
-      <td>📗 Current Title</td>
+      <td>📗 Current Position</td>
+      <td><b>Master candidate in Integrated Science<b></td>
+    </tr>
+    <tr>
+      <td>💻 Current Company</td>
       <td><b>N/A<b></td>
     </tr>
     <tr>
-      <td>💻 Company</td>
-      <td><b>N/A<b></td>
-    </tr>
-    <tr>
-      <td>🏫 Previous Uni</td>
+      <td>🏫 Current Uni</td>
       <td><b><i>Vietnam National University of Ho Chi Minh City - University of Science</i></b></td>
     </tr>
     <tr>
