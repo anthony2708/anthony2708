@@ -5,7 +5,9 @@ description: "Trang cung cấp thông tin về các điều khoản trước khi
 draft: false
 ---
 
-- [I. Chính sách về Bảo vệ dữ liệu cá nhân](#i-chính-sách-về-bảo-vệ-dữ-liệu-cá-nhân)
+Nội dung đã được chuyển sang trang [này](https://builetuananh.substack.com/privacy)
+
+<!-- - [I. Chính sách về Bảo vệ dữ liệu cá nhân](#i-chính-sách-về-bảo-vệ-dữ-liệu-cá-nhân)
    * [1. Dữ liệu cá nhân (sau đây gọi tắt là Dữ liệu)](#1-dữ-liệu-cá-nhân-sau-đây-gọi-tắt-là-dữ-liệu)
    * [2. Xử lý dữ liệu](#2-xử-lý-dữ-liệu)
    * [3. Phạm vi về Bảo vệ dữ liệu](#3-phạm-vi-về-bảo-vệ-dữ-liệu)
@@ -113,4 +115,4 @@ Vui lòng liên hệ qua email [builetuananh2708@gmail.com](mailto:builetuananh2
 2. Phiên bản trên trang mạng này luôn là **phiên bản mới nhất**. Nếu phiên bản này có những điều khoản trái với Nghị định 13/2013/NĐ-CP, hoặc các luật của Quốc hội, hoặc Nghị định, Thông tư của Chính phủ, Bộ ngành kế thừa nguyên trạng hoặc sửa đổi Nghị định này, thì áp dụng Nghị định 13/2013/NĐ-CP, hoặc các luật, Nghị định, Thông tư tương ứng trong xử lý các tranh chấp phát sinh.
 
 ### II. Các chính sách khác liên quan
-Đối với hoạt động kinh doanh sách trên không gian mạng, các chính sách về **Đổi trả và Hoàn tiền** cũng như **Giao nhận và Thanh toán** sẽ được cung cấp đầy đủ và chính thức trong **Email Báo giá** sau khi chúng tôi nhận được yêu cầu liên hệ của quý khách.
+Đối với hoạt động kinh doanh sách trên không gian mạng, các chính sách về **Đổi trả và Hoàn tiền** cũng như **Giao nhận và Thanh toán** sẽ được cung cấp đầy đủ và chính thức trong **Email Báo giá** sau khi chúng tôi nhận được yêu cầu liên hệ của quý khách. -->
