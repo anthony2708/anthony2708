@@ -7656,10 +7656,10 @@ starlight-cooler-credit@^0.7.1:
   resolved "https://registry.yarnpkg.com/starlight-cooler-credit/-/starlight-cooler-credit-0.7.1.tgz#48d2145fcc0716dd6d9a748f059e53743eae2da1"
   integrity sha512-ZxfO994CXH2d9bq+2EjSwr0yvaksD4y2I+1ID2eEXKr1arx05xx6YblFZtVkN/W+rmXHvz4sTNtyrJFZDAlIRg==
 
-starlight-image-zoom@^0.16.2:
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/starlight-image-zoom/-/starlight-image-zoom-0.16.2.tgz#11d4b38c7dae946c45bb37fc516ff5cbdfc94ca2"
-  integrity sha512-TF3TGjkb3d8hsYE5Hr09vTVAG0SsozNGQRy0Xy29zHqxNZVorrnE7CsddO98M6NA1KbKg4p2sNrCq59COLL80A==
+starlight-image-zoom@^0.16.3:
+  version "0.16.3"
+  resolved "https://registry.yarnpkg.com/starlight-image-zoom/-/starlight-image-zoom-0.16.3.tgz#6c81bd1bf43a9d5120b264a9de7ae9b95ac2d3cb"
+  integrity sha512-Bvpb+ybxeWsIGU9QilpguiokjctzMNjiEbAvQMyQakEzcjzB7t2q8EMu4k1aIjVaRfrchD1rdbe3Nq40iLCjkA==
   dependencies:
     mdast-util-mdx-jsx "^3.2.0"
     rehype-raw "^7.0.0"
