@@ -298,14 +298,14 @@
     "@astrojs/react-renderer" "^0.1.3"
     "@vitejs/plugin-react" "^6.2.1"
 
-"@astrojs/rss@^4.0.19":
-  version "4.0.19"
-  resolved "https://registry.yarnpkg.com/@astrojs/rss/-/rss-4.0.19.tgz#a0e6198dba8125fc3e0d8a2645d0987f538cbc09"
-  integrity sha512-e+z5wYeYtffQdHQO8c2tkSd2JEBdAuRXJV4ZEU5IxkYeE6e39woDd7nw1PH1Kk2tEYNCYuKdylnnbhGmt61awA==
+"@astrojs/rss@^4.0.20":
+  version "4.0.20"
+  resolved "https://registry.yarnpkg.com/@astrojs/rss/-/rss-4.0.20.tgz#c969f7bf6db15b1fc31fe8fba756154dc7ec0bb9"
+  integrity sha512-sCVmRCW0JabcHFx0K7KI/FTik9RRDpJUimOtJgW1YC0A6sHCIk572PcUkadVlm50IRtu8zWSvZ8ik/4rvilyEg==
   dependencies:
-    fast-xml-parser "^5.5.7"
+    fast-xml-parser "^5.12.1"
     piccolore "^0.1.3"
-    zod "^4.3.6"
+    zod "^4.6.7"
 
 "@astrojs/runtime@^0.1.1", "@astrojs/runtime@^0.1.2":
   version "0.1.2"
@@ -4429,10 +4429,10 @@ domhandler@^6.0.0:
   dependencies:
     domelementtype "^3.0.0"
 
-dompurify@3.4.8, dompurify@^3.4.12, dompurify@^3.4.17:
-  version "3.4.17"
-  resolved "https://registry.yarnpkg.com/dompurify/-/dompurify-3.4.17.tgz#074bbb24eaa419535ac19ffe7f663104b0e1543d"
-  integrity sha512-B/pSlYVHQ58kqISD/yDjuJ1yfzI34m1gF4lAod2bwSRhiN4K5Cl3H8Af7hqB2PmTL911tdEudnnXn5FnhRoz0w==
+dompurify@3.4.8, dompurify@^3.4.12, dompurify@^3.5.0:
+  version "3.5.1"
+  resolved "https://registry.yarnpkg.com/dompurify/-/dompurify-3.5.1.tgz#554f0ec067e61a0952c4d922e4a89b0809331558"
+  integrity sha512-9fRTM0QJhaSDzR2y4Ym59AW3J3wvNIsQrFQmDilCsExEA/Daks2t5UXh75tE38PB7v8S2/3+JP1UT89Zo9YvEg==
   optionalDependencies:
     "@types/trusted-types" "^2.0.7"
 
@@ -4741,7 +4741,7 @@ fast-xml-builder@^1.3.2:
     path-expression-matcher "^1.6.2"
     xml-naming "^0.3.0"
 
-fast-xml-parser@^5.12.1, fast-xml-parser@^5.5.7:
+fast-xml-parser@^5.12.1:
   version "5.12.1"
   resolved "https://registry.yarnpkg.com/fast-xml-parser/-/fast-xml-parser-5.12.1.tgz#a0f3ebed7a1107db9456c0dd0ed233cbc00ae709"
   integrity sha512-wR8dO/fx+z8C5exuem1e7BKOWvjsuzvjS/tvA/Xu3Z1zQqJGcXrPzXbcAiaMgp2KjreEROcTkmnnisrcmJ2hYQ==
@@ -5806,10 +5806,10 @@ marked@^16.3.0:
   resolved "https://registry.yarnpkg.com/marked/-/marked-16.4.2.tgz#4959a64be6c486f0db7467ead7ce288de54290a3"
   integrity sha512-TI3V8YYWvkVf3KJe1dRkpnjs68JUPyEa5vjKrp1XEEJUAOaQc+Qj+L1qWbPd0SJuAdQkFU0h73sXXqwDYxsiDA==
 
-marked@^18.1.2:
-  version "18.1.2"
-  resolved "https://registry.yarnpkg.com/marked/-/marked-18.1.2.tgz#358c831ed0c4278f97e517af6769e2f213b048ac"
-  integrity sha512-DfOnvLAQ6WYeWxWO1u4RyFOeqyHup6dks5PPqnoFiooU7ipRvidO/2j8plhAHIiZg574E9ZlzSjUiPMLAzFkgg==
+marked@^18.4.0:
+  version "18.4.0"
+  resolved "https://registry.yarnpkg.com/marked/-/marked-18.4.0.tgz#047aea549843281a505590b22c2bb5c8ffdda43b"
+  integrity sha512-evbvoaiBPFO2lk2kSkIbrwjPMuX/HjKyefPdZbtwccsJWY91xlLF/SzB5hRsAOwStztmKC09i+IGsUcTYMt//A==
 
 mdast-util-definitions@^6.0.0:
   version "6.0.0"
@@ -6922,6 +6922,15 @@ postcss@^8.4.38, postcss@^8.5.32, postcss@^8.5.33:
     picocolors "^1.1.1"
     source-map-js "^1.2.2"
 
+postcss@^8.5.34:
+  version "8.5.34"
+  resolved "https://registry.yarnpkg.com/postcss/-/postcss-8.5.34.tgz#2c831942dc7c6896aa87e891e6e38c8f56f02c3f"
+  integrity sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==
+  dependencies:
+    nanoid "^3.3.20"
+    picocolors "^1.1.1"
+    source-map-js "^1.2.4"
+
 powershell-utils@^0.2.0, powershell-utils@^0.2.1:
   version "0.2.1"
   resolved "https://registry.yarnpkg.com/powershell-utils/-/powershell-utils-0.2.1.tgz#0853016f5b3c12d52b9571c8fe8059677d9ddbe2"
@@ -6951,7 +6960,12 @@ prettier-plugin-tailwindcss@^0.8.1:
   resolved "https://registry.yarnpkg.com/prettier-plugin-tailwindcss/-/prettier-plugin-tailwindcss-0.8.1.tgz#bb30f2794dbaa2ef0d36e39ebc258c8c03d8f0c3"
   integrity sha512-iaFMYqDsE4ffdDkn5qup0j5f2aCEBFZrdrZnvu9QKTlWx/iGPeQ4HHu7b7fCPMxeo9nwQBiOAh2nSypdFYWJkw==
 
-prettier@^3.10.1, prettier@^3.8.1, prettier@^3.9.10:
+prettier@^3.10.2:
+  version "3.10.2"
+  resolved "https://registry.yarnpkg.com/prettier/-/prettier-3.10.2.tgz#b5cecbafb490b54f749723ca735ee3407a5834c9"
+  integrity sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==
+
+prettier@^3.8.1, prettier@^3.9.10:
   version "3.10.1"
   resolved "https://registry.yarnpkg.com/prettier/-/prettier-3.10.1.tgz#00b1c1872f9650ec22093d5bdafdca0fe6760f77"
   integrity sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==
@@ -7631,6 +7645,11 @@ smol-toml@^1.6.0, smol-toml@^1.9.0, smol-toml@^1.9.1:
   resolved "https://registry.yarnpkg.com/source-map-js/-/source-map-js-1.2.2.tgz#79fb88d97535a21cb27162cb05d211b67acea4ab"
   integrity sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw==
 
+source-map-js@^1.2.4:
+  version "1.3.0"
+  resolved "https://registry.yarnpkg.com/source-map-js/-/source-map-js-1.3.0.tgz#4456112bd033ae3ed9feaa584bec4f08a409b727"
+  integrity sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==
+
 source-map@^0.7.0, source-map@^0.7.6:
   version "0.7.6"
   resolved "https://registry.yarnpkg.com/source-map/-/source-map-0.7.6.tgz#a3658ab87e5b6429c8a1f3ba0083d4c61ca3ef02"
@@ -7656,10 +7675,10 @@ starlight-cooler-credit@^0.7.1:
   resolved "https://registry.yarnpkg.com/starlight-cooler-credit/-/starlight-cooler-credit-0.7.1.tgz#48d2145fcc0716dd6d9a748f059e53743eae2da1"
   integrity sha512-ZxfO994CXH2d9bq+2EjSwr0yvaksD4y2I+1ID2eEXKr1arx05xx6YblFZtVkN/W+rmXHvz4sTNtyrJFZDAlIRg==
 
-starlight-image-zoom@^0.16.2:
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/starlight-image-zoom/-/starlight-image-zoom-0.16.2.tgz#11d4b38c7dae946c45bb37fc516ff5cbdfc94ca2"
-  integrity sha512-TF3TGjkb3d8hsYE5Hr09vTVAG0SsozNGQRy0Xy29zHqxNZVorrnE7CsddO98M6NA1KbKg4p2sNrCq59COLL80A==
+starlight-image-zoom@^0.16.3:
+  version "0.16.3"
+  resolved "https://registry.yarnpkg.com/starlight-image-zoom/-/starlight-image-zoom-0.16.3.tgz#6c81bd1bf43a9d5120b264a9de7ae9b95ac2d3cb"
+  integrity sha512-Bvpb+ybxeWsIGU9QilpguiokjctzMNjiEbAvQMyQakEzcjzB7t2q8EMu4k1aIjVaRfrchD1rdbe3Nq40iLCjkA==
   dependencies:
     mdast-util-mdx-jsx "^3.2.0"
     rehype-raw "^7.0.0"
