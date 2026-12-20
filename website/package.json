@@ -19,7 +19,7 @@
     "@astrojs/sitemap": "^3.7.6",
     "@astrojs/starlight": "^0.43.2",
     "@justinribeiro/lite-youtube": "^1.9.0",
-    "@slidev/cli": "^53.2.1",
+    "@slidev/cli": "^53.5.1",
     "@slidev/theme-default": "latest",
     "@slidev/theme-seriph": "latest",
     "@tailwindcss/vite": "^4.3.5",
