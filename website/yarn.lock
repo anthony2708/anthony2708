@@ -7285,17 +7285,17 @@ plantuml-encoder@^1.4.0:
   resolved "https://registry.yarnpkg.com/plantuml-encoder/-/plantuml-encoder-1.4.0.tgz#7899302cf785de956bf1a167e15420feee5975f7"
   integrity sha512-sxMwpDw/ySY1WB2CE3+IdMuEcWibJ72DDOsXLkSmEaSzwEUaYBT6DWgOfBiHGCux4q433X6+OEFWjlVqp7gL6g==
 
-playwright-chromium@^1.65.2:
-  version "1.66.0"
-  resolved "https://registry.yarnpkg.com/playwright-chromium/-/playwright-chromium-1.66.0.tgz#d9f905e8086d7a207c8488befbe60dc0d95b5968"
-  integrity sha512-Qxgso6rgotX0XOCeSnF51vuL3dxh/MPO3el8fGoTP5YD4u7sQ4ollH22PbupPalWHccEGATvxbZpaqIYgk1TMw==
+playwright-chromium@^1.66.1:
+  version "1.66.1"
+  resolved "https://registry.yarnpkg.com/playwright-chromium/-/playwright-chromium-1.66.1.tgz#3a4dd7609c9289bb837480164b59d864f5a918ef"
+  integrity sha512-PEeU0lLZ7W/Ii6rPrQbi1z5ry0SCAEpoPMGDBoy8eIXnAAj3s+IO0coGFMG4KXw8JXl5jftBPrthC3tc26wRKA==
   dependencies:
-    playwright-core "1.66.0"
+    playwright-core "1.66.1"
 
-playwright-core@1.66.0:
-  version "1.66.0"
-  resolved "https://registry.yarnpkg.com/playwright-core/-/playwright-core-1.66.0.tgz#ecaf760ace3fb26b085d7c8210b0e875eb1bd3b4"
-  integrity sha512-VjAtmvoI0E5oNYeas7l4sVNybr2Q0fW67YLQGdXQgYvG4YV2DivtSDRaKnVuJuRYhqE6lBs/Mbq7B0FELupSjA==
+playwright-core@1.66.1:
+  version "1.66.1"
+  resolved "https://registry.yarnpkg.com/playwright-core/-/playwright-core-1.66.1.tgz#4517860d083771a4db40385c87cdf79653671a97"
+  integrity sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==
 
 points-on-curve@0.2.0, points-on-curve@^0.2.0:
   version "0.2.0"
